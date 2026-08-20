@@ -12,6 +12,21 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./features/course-detail/course-detail').then((m) => m.CourseDetailComponent),
   },
-
+  {
+path: 'dashboard',
+loadComponent: () =>
+import('./features/instructor-dashboard/instructor-dashboard')
+.then(m => m.InstructorDashboardComponent)
+},
+  {
+    path: 'enrollments',
+    loadComponent: () =>
+      import('./features/enrollment-list/enrollment-list').then(
+        (m) => m.EnrollmentListComponent,
+      ),
+  },
+  // ... your existing routes (enrollment-list, etc.)
   { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
 ];
+
+
