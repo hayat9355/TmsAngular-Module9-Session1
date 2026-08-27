@@ -58,15 +58,20 @@
           "defaultConfiguration": "production"
         },
         "serve": {
+          "options": {
+              "proxyConfig": "proxy.conf.json"
+                },
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
               "buildTarget": "TmsAngular-Module8-Session1:build:production"
             },
+            
             "development": {
               "buildTarget": "TmsAngular-Module8-Session1:build:development"
             }
           },
+          
           "defaultConfiguration": "development"
         },
         "test": {
