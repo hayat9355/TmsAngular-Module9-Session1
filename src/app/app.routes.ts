@@ -25,6 +25,14 @@ import('./features/instructor-dashboard/instructor-dashboard')
         (m) => m.EnrollmentListComponent,
       ),
   },
+  {
+
+path: 'grade-submission',
+loadComponent: () =>
+import('./features/grade-submission/grade-submission.component')
+.then(m => m.GradeSubmissionComponent),
+},
+  
   // ... your existing routes (enrollment-list, etc.)
   { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
 ];
